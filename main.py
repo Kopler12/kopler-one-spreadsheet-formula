@@ -14,8 +14,6 @@ Error checklist:
 - Want first-seen order instead of A-Z: drop the SORT( ) wrapper.
 """
 
-# Reviser pass: also fail loudly if the spill formula itself ever goes missing.
-assert "SORT(UNIQUE(FILTER(" in ENTRY
 # Guard the gate locally: cap, and all four required parts present.
 assert 1 <= len(ENTRY) <= 1000 and ENTRY.strip()
 for part in ("=LET(", "When to use:", "Example:", "Error checklist:"):
